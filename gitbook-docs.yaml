@@ -1,8 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: Senior Says
   structure:
-    - key: senior-says
+    - type: space
+      key: senior-says
       title: Senior Says
       path: senior-says
+      default: true
       content:
         directory: .
