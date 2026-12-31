@@ -1,5 +1,3 @@
-![Senior Says 2027 Edition](cover-2027.webp)
-
 # Senior Says
 
 **Drone Forensics Cases — Most Similar Is Not Proof**
@@ -8,6 +6,8 @@
 
 前輩是現在教你的人，專家是學生練好後成為的人。
 最像，不等於證明。先分清事實、推論、未知，再往下走。
+
+![Senior Says 2027 Edition](cover-2027.webp)
 
 # 前輩教你查案
 
