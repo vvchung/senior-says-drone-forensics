@@ -8,4 +8,4 @@ site:
       path: senior-says
       default: true
       content:
-        directory: .
+        directory: ./
