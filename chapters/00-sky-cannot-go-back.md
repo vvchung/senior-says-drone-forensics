@@ -63,5 +63,5 @@ CPA408 地速 12 節、高度貼地，最合理的判斷是？
 
 ---
 
-*取材自 EP01《天空不能倒退》與 EP01.5《小編自首續集》公開查證。*
+*取材自 [EP01《天空不能倒退》](https://www.facebook.com/reel/4853194508227720) 與 [EP01.5《小編自首續集》](https://www.facebook.com/permalink.php?story_fbid=pfbid02esTSbKkQuGXTRfyFPKMgkfxxt4emLSGQKsXKyunzyj6bKbt3MSCHJck5XLVRKGHol&id=61580673466407) 公開查證。*
 *下一章預告：1 月｜保險勘災——一張理賠照片，要經得起稽核。*
