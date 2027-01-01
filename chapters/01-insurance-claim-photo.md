@@ -20,7 +20,7 @@
 
 前輩把結案金句寫在白板上：**A claim photo must survive audit.**
 
-## 術語卡（10）
+## 本章術語卡
 
 | 中文 | English | 一句話 |
 |---|---|---|
